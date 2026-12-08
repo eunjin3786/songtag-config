@@ -1,8 +1,8 @@
 # songtag-config
 
-SongTag(iOS) 앱의 **원격 설정** 저장소. 앱은 실행 시 두 파일을 읽는다.
+SongTag 앱의 **원격 설정** 저장소. 앱은 실행 시 두 파일을 읽는다.
 
-- `version.json`: 서비스 종료 / 강제 업데이트 / 업데이트 권고 / 공지
+- `version.json`(iOS) · `version-android.json`(Android): 서비스 종료 / 강제 업데이트 / 업데이트 권고 / 공지. 스키마는 같고, Android 는 `storeURL` 에 Play 스토어 링크, 버전은 `versionName` 과 비교
 - `korean-aliases.json`: 한글 검색 사전 (한글 별칭 → iTunes 원제). 앱 업데이트 없이 한글 검색어를 늘린다
 
 - 앱이 읽는 주소(raw): `https://raw.githubusercontent.com/eunjin3786/songtag-config/main/version.json`
