@@ -33,6 +33,7 @@ SongTag(iOS) 앱의 **원격 설정** 저장소. 앱은 실행 시 두 파일을
 | `notice.id` | string | 공지 식별자. 사용자가 "확인" 누르면 그 id는 다시 안 뜸. **새 공지는 id를 바꿔야 다시 뜬다** |
 | `notice.title` | string? | 제목 |
 | `notice.message` | string | 본문 (필수) |
+| `showsRedeemCode` | bool? | PRO 결제 시트의 "코드 사용" 버튼 노출. `false`면 숨김, 생략하거나 설정을 못 받으면 보임 |
 
 ## 예시
 
