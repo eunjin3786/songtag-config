@@ -1,0 +1,695 @@
+{
+ "_comment": "한글 별칭 → iTunes 원제. 곡은 jams-map songs.title_ko 스냅샷(2026-12-08)",
+ "artists": [
+  {
+   "id": 962221033,
+   "name": "Mrs. GREEN APPLE",
+   "aliases": [
+    "미세스그린애플",
+    "미세스그린",
+    "미세스",
+    "미세그린",
+    "미그레",
+    "밋세스",
+    "미세스그린애뿔",
+    "mga"
+   ]
+  },
+  {
+   "id": 1360524149,
+   "name": "Motoki Ohmori",
+   "aliases": [
+    "오모리모토키",
+    "오모리",
+    "모토키"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "ko": "바이킹",
+   "title": "Viking",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "프러포즈",
+   "title": "ProPose",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "러빈",
+   "title": "lovin'",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "러브 미 러브 유",
+   "title": "Love me, Love you",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "어보이드 노트",
+   "title": "アボイドノート",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "프레젠트",
+   "title": "PRESENT",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "시어터",
+   "title": "Theater",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "브랜드 뉴",
+   "title": "Brand New",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "공범",
+   "title": "共犯",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "신데렐라",
+   "title": "シンデレラ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "책과 혜성",
+   "title": "本と彗星",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "아 포스테리오리",
+   "title": "ア・ポステリオリ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "굿 데이",
+   "title": "GOOD DAY",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "에피소드",
+   "title": "エピソード",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "루루",
+   "title": "lulu.",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "바람과 마을",
+   "title": "風と町",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "리얼리 리얼리",
+   "title": "Really Really",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "프로젝트 4",
+   "title": "プロジェクト4",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "속임수",
+   "title": "瞞し",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "금지된 놀이",
+   "title": "禁じた遊び",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "캐링 해피니스",
+   "title": "Carrying Happiness",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "여름의 그림자",
+   "title": "夏の影",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "버라이어티",
+   "title": "Variety",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "파티",
+   "title": "PARTY",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "시작",
+   "title": "はじまり",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "데이 아",
+   "title": "They are",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "우 우 우",
+   "title": "WHOO WHOO WHOO",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "스마일 오브 드리머",
+   "title": "スマイロブドリーマ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "스플래시",
+   "title": "SPLASH!!!",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "리버스",
+   "title": "REVERSE",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "커피",
+   "title": "Coffee",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "온 마이 마인드",
+   "title": "On My MiND",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "블리자드",
+   "title": "Blizzard",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "언러브리스",
+   "title": "アンラブレス",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "론리니스",
+   "title": "Loneliness",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "노른",
+   "title": "norn",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "오렌지빛",
+   "title": "橙",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "두들",
+   "title": "Doodle",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "비에프에프",
+   "title": "BFF",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "필링",
+   "title": "Feeling",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "플로리지널",
+   "title": "フロリジナル",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "점묘의 노래",
+   "title": "点描の唄",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "아 프리오리",
+   "title": "ア・プリオリ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "등불",
+   "title": "灯火",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "블루 앰비언스",
+   "title": "ブルーアンビエンス",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "너를 몰라",
+   "title": "君を知らない",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "끝없이",
+   "title": "延々",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "달과 아네모네",
+   "title": "月とアネモネ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "애정과 창끝",
+   "title": "愛情と矛先",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "쪽빛",
+   "title": "藍",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "나무꾼 시계",
+   "title": "キコリ時計",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "나",
+   "title": "私",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "넘버 세븐",
+   "title": "No.7",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "미스카사즈",
+   "title": "ミスカサズ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "심플",
+   "title": "SimPle",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "인터루드",
+   "title": "InTerLuDe",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "허그",
+   "title": "Hug",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "헬로",
+   "title": "HeLLo",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "서기의 노래",
+   "title": "庶幾の唄",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "라이온",
+   "title": "Lion",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "장난감 병정",
+   "title": "おもちゃの兵隊",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "절세생물",
+   "title": "絶世生物",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "소프트 드링크",
+   "title": "soFt-dRink",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "우부",
+   "title": "うブ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "오즈",
+   "title": "Oz",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "저스트 어 프렌드",
+   "title": "Just a Friend",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "팩토리",
+   "title": "FACTORY",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "엄브렐라",
+   "title": "umbrella",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "저니",
+   "title": "JOURNEY",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "나니오 나니오",
+   "title": "ナニヲナニヲ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "컨플릭트",
+   "title": "CONFLICT",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "안젠파이",
+   "title": "アンゼンパイ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "나날과 너",
+   "title": "日々と君",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "월 플라워",
+   "title": "WaLL FloWeR",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "리스키 게임",
+   "title": "リスキーゲーム",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "엘피",
+   "title": "L.P",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "브이아이피",
+   "title": "VIP",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "젠마이",
+   "title": "ゼンマイ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "로그",
+   "title": "Log",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "춘수",
+   "title": "春愁",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "빛의 노래",
+   "title": "光のうた",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "츠키마시테와",
+   "title": "ツキマシテハ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "스위치",
+   "title": "SwitCh",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "당신에게",
+   "title": "あなたに",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "사랑과 노래",
+   "title": "恋と吟",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "그림책",
+   "title": "えほん",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "들에 피는 노래",
+   "title": "ノニサクウタ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "도덕과 접시",
+   "title": "道徳と皿",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "나의 것",
+   "title": "僕のこと",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "푸름과 여름",
+   "title": "青と夏",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "쿠다리",
+   "title": "クダリ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "케모사비",
+   "title": "Ke-Mo Sah-Bee",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "로맨티시즘",
+   "title": "ロマンチシズム",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "거짓말 아니야",
+   "title": "嘘じゃないよ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "하우 투",
+   "title": "How-to",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "수프",
+   "title": "Soup",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "서클",
+   "title": "Circle",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "포크테일",
+   "title": "Folktale",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "스타덤",
+   "title": "スターダム",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "가호진",
+   "title": "我逢人",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "스타트",
+   "title": "StaRt",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "스피킹",
+   "title": "Speaking",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "퍼블릭",
+   "title": "パブリック",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "사마마 페스티벌",
+   "title": "サママ・フェスティバル!",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "인 더 모닝",
+   "title": "In the Morning",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "고래의 노래",
+   "title": "鯨の唄",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "어딘가에서 해는 뜬다",
+   "title": "どこかで日は昇る",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "원티드 원티드",
+   "title": "WanteD! WanteD!",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "아우프헤벤",
+   "title": "アウフヘーベン",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "뉴 마이 노멀",
+   "title": "ニュー・マイ・ノーマル",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "댄스홀",
+   "title": "ダンスホール",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "소란지",
+   "title": "Soranji",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "나는 최강",
+   "title": "私は最強",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "케세라세라",
+   "title": "ケセラセラ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "매직",
+   "title": "Magic",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "안테나",
+   "title": "ANTENNA",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "나흐트무지크",
+   "title": "ナハトムジーク",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "라일락",
+   "title": "ライラック",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "디어",
+   "title": "Dear",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "콜럼버스",
+   "title": "コロンブス",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "아폴로도로스",
+   "title": "アポロドロス",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "파밀리에",
+   "title": "familie",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "비터 바캉스",
+   "title": "ビターバカンス",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "달링",
+   "title": "ダーリン",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "쿠스시키",
+   "title": "クスシキ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "천국",
+   "title": "天国",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "브렉퍼스트",
+   "title": "breakfast",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "기쁨의 씨앗",
+   "title": "慶びの種",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "인스피레이션",
+   "title": "InsPirATioN",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "애티튜드",
+   "title": "Attitude",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "인페르노",
+   "title": "インフェルノ",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "치어스",
+   "title": "CHEERS",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
+   "ko": "파트 오브 미",
+   "title": "Part of me",
+   "artist": "Mrs. GREEN APPLE"
+  }
+ ]
+}
