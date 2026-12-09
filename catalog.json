@@ -1,0 +1,2874 @@
+{
+ "_comment": "Mrs. GREEN APPLE 곡 목록(jams-map DB 사본, 매일 자동 갱신) + 아티스트 한글 별칭. artists 는 직접 고치고, songs 는 scripts/sync_catalog.py 가 덮어쓴다",
+ "artists": [
+  {
+   "id": 962221033,
+   "name": "Mrs. GREEN APPLE",
+   "aliases": [
+    "미세스그린애플",
+    "미세스그린",
+    "미세스",
+    "미세그린",
+    "밋세스",
+    "미세스그린애뿔",
+    "mga"
+   ]
+  },
+  {
+   "id": 1360524149,
+   "name": "Motoki Ohmori",
+   "aliases": [
+    "오모리모토키",
+    "오모리",
+    "모토키"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "slug": "really-really",
+   "title": "Really Really",
+   "titleEn": null,
+   "titleKo": "리얼리 리얼리",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173276,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "variety",
+   "title": "Variety",
+   "titleEn": null,
+   "titleKo": "버라이어티",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173287,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "a-posteriori",
+   "title": "ア・ポステリオリ",
+   "titleEn": "A Posteriori",
+   "titleKo": "아 포스테리오리",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173143,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "episode",
+   "title": "エピソード",
+   "titleEn": "Episode",
+   "titleKo": "에피소드",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173145,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "cinderella",
+   "title": "シンデレラ",
+   "titleEn": "Cinderella",
+   "titleKo": "신데렐라",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173126,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "project-4",
+   "title": "プロジェクト4",
+   "titleEn": "Project 4",
+   "titleKo": "프로젝트 4",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173277,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "kyohan",
+   "title": "共犯",
+   "titleEn": "Kyohan",
+   "titleKo": "공범",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808172970,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "hon-to-suisei",
+   "title": "本と彗星",
+   "titleEn": "Hon to Suisei",
+   "titleKo": "책과 혜성",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173138,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "mayakashi",
+   "title": "瞞し",
+   "titleEn": "Mayakashi",
+   "titleKo": "속임수",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173279,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "kinjita-asobi",
+   "title": "禁じた遊び",
+   "titleEn": "Kinjita Asobi",
+   "titleKo": "금지된 놀이",
+   "firstReleaseDate": "2026-09-30",
+   "releases": [
+    {
+     "trackId": 6808173281,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "slug": "brand-new",
+   "title": "Brand New",
+   "titleEn": null,
+   "titleKo": "브랜드 뉴",
+   "firstReleaseDate": "2026-07-13",
+   "releases": [
+    {
+     "trackId": 6808172958,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-07-13"
+    },
+    {
+     "trackId": 6788211810,
+     "album": "Brand New",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/a0/b6/41a0b6b9-a720-25e5-fc69-7e9c3ca1296e/26UMGIM73217.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-07-13"
+    }
+   ]
+  },
+  {
+   "slug": "wind-and-town",
+   "title": "風と町",
+   "titleEn": "Wind and Town",
+   "titleKo": "바람과 마을",
+   "firstReleaseDate": "2026-04-13",
+   "releases": [
+    {
+     "trackId": 6808173275,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-04-13"
+    },
+    {
+     "trackId": 1891943326,
+     "album": "風と町",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/ec/7a/2fec7a5e-7ea1-ebc4-4d41-164790ccbabd/26UMGIM40658.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-04-13"
+    }
+   ]
+  },
+  {
+   "slug": "lulu",
+   "title": "lulu.",
+   "titleEn": null,
+   "titleKo": "루루",
+   "firstReleaseDate": "2026-01-12",
+   "releases": [
+    {
+     "trackId": 6808173147,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-01-12"
+    },
+    {
+     "trackId": 1867354081,
+     "album": "lulu.",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/57/00/0c570009-660c-0faa-c53b-8f06ce2b04ea/25UM2IM10507.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2026-01-12"
+    }
+   ]
+  },
+  {
+   "slug": "good-day",
+   "title": "GOOD DAY",
+   "titleEn": null,
+   "titleKo": "굿 데이",
+   "firstReleaseDate": "2025-09-28",
+   "releases": [
+    {
+     "trackId": 6808173144,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-09-28"
+    },
+    {
+     "trackId": 1841344390,
+     "album": "GOOD DAY",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/b9/43/65b943b4-5740-4345-9d5b-df1cd2040a52/25UM1IM36530.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-09-28"
+    }
+   ]
+  },
+  {
+   "slug": "summer-shadow",
+   "title": "夏の影",
+   "titleEn": "Summer Shadow",
+   "titleKo": "여름의 그림자",
+   "firstReleaseDate": "2025-08-11",
+   "releases": [
+    {
+     "trackId": 6808173286,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-08-11"
+    },
+    {
+     "trackId": 1831207784,
+     "album": "夏の影",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/0e/26/520e26a9-4971-a144-1eea-fdbd8bfb0043/25UM1IM14224.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-08-11"
+    }
+   ]
+  },
+  {
+   "slug": "seeds-of-delight",
+   "title": "慶びの種",
+   "titleEn": "Seeds of Delight",
+   "titleKo": "기쁨의 씨앗",
+   "firstReleaseDate": "2025-07-07",
+   "releases": [
+    {
+     "trackId": 1823814363,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-07-07"
+    }
+   ]
+  },
+  {
+   "slug": "carrying-happiness",
+   "title": "Carrying Happiness",
+   "titleEn": null,
+   "titleKo": "캐링 해피니스",
+   "firstReleaseDate": "2025-07-01",
+   "releases": [
+    {
+     "trackId": 6808173285,
+     "album": "POPS",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-07-19"
+    },
+    {
+     "trackId": 1822388702,
+     "album": "Carrying Happiness (Tokyo Disney Resort Version)",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/a8/67/eaa8670b-69ac-2af1-baa3-333cd3d9b591/25UMGIM86616.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-07-01"
+    },
+    {
+     "trackId": 1826924334,
+     "album": "Carrying Happiness",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/74/86/44748685-0187-9f7f-f585-0de2e36cb289/25UMGIM89667.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-07-19"
+    }
+   ]
+  },
+  {
+   "slug": "breakfast",
+   "title": "breakfast",
+   "titleEn": null,
+   "titleKo": "브렉퍼스트",
+   "firstReleaseDate": "2025-06-04",
+   "releases": [
+    {
+     "trackId": 1817561951,
+     "album": "breakfast",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/b6/ab/e3b6ab94-736f-5c9f-f07e-051c4dc7664f/25UMGIM72326.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-06-04"
+    },
+    {
+     "trackId": 1823814362,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-06-04"
+    }
+   ]
+  },
+  {
+   "slug": "heaven",
+   "title": "天国",
+   "titleEn": "Heaven",
+   "titleKo": "천국",
+   "firstReleaseDate": "2025-05-02",
+   "releases": [
+    {
+     "trackId": 1810410952,
+     "album": "天国",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/d4/11/2dd411d7-faab-2f02-564a-3b8ac40062b9/25UMGIM55302.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-05-02"
+    },
+    {
+     "trackId": 1823814207,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-05-02"
+    }
+   ]
+  },
+  {
+   "slug": "kusushiki",
+   "title": "クスシキ",
+   "titleEn": "KUSUSHIKI",
+   "titleKo": "쿠스시키",
+   "firstReleaseDate": "2025-04-05",
+   "releases": [
+    {
+     "trackId": 1804230388,
+     "album": "クスシキ",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/13/a2/f213a26f-355f-95da-c119-a0571d28cdd1/25UMGIM46524.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-04-05"
+    },
+    {
+     "trackId": 1823814206,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-04-05"
+    }
+   ]
+  },
+  {
+   "slug": "darling",
+   "title": "ダーリン",
+   "titleEn": "Darling",
+   "titleKo": "달링",
+   "firstReleaseDate": "2025-01-20",
+   "releases": [
+    {
+     "trackId": 1790599512,
+     "album": "ダーリン",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/b9/27/7bb92776-1f4a-06c6-e36e-de889f2b8620/25UMGIM01757.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-01-20"
+    },
+    {
+     "trackId": 1823814205,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-01-20"
+    }
+   ]
+  },
+  {
+   "slug": "bitter-vacances",
+   "title": "ビターバカンス",
+   "titleEn": "Bitter Vacances",
+   "titleKo": "비터 바캉스",
+   "firstReleaseDate": "2024-11-29",
+   "releases": [
+    {
+     "trackId": 1780452035,
+     "album": "ビターバカンス",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/71/e4/8071e497-c866-d369-1ff4-bf42d2ce099a/24UM1IM25234.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-11-29"
+    },
+    {
+     "trackId": 1823814204,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-11-29"
+    }
+   ]
+  },
+  {
+   "slug": "familie",
+   "title": "familie",
+   "titleEn": null,
+   "titleKo": "파밀리에",
+   "firstReleaseDate": "2024-08-09",
+   "releases": [
+    {
+     "trackId": 1760670654,
+     "album": "familie",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/5f/f6/345ff67f-c93d-108b-9f74-db8949fe3d63/24UMGIM76510.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-08-09"
+    },
+    {
+     "trackId": 1823814201,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-08-09"
+    }
+   ]
+  },
+  {
+   "slug": "apollodorus",
+   "title": "アポロドロス",
+   "titleEn": "Apollodorus",
+   "titleKo": "아폴로도로스",
+   "firstReleaseDate": "2024-07-03",
+   "releases": [
+    {
+     "trackId": 1754080057,
+     "album": "アポロドロス",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/15/bd/5215bd50-a415-0272-9164-f45cfff099e3/24UMGIM64300.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-07-03"
+    },
+    {
+     "trackId": 1823814200,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-07-03"
+    }
+   ]
+  },
+  {
+   "slug": "columbus",
+   "title": "コロンブス",
+   "titleEn": "Columbus",
+   "titleKo": "콜럼버스",
+   "firstReleaseDate": "2024-06-12",
+   "releases": [
+    {
+     "trackId": 1750182331,
+     "album": "コロンブス",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/0d/b0/1f0db09e-e68c-f587-526c-a51878c6d130/24UMGIM59238.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-06-12"
+    },
+    {
+     "trackId": 1823814199,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-06-12"
+    }
+   ]
+  },
+  {
+   "slug": "dear",
+   "title": "Dear",
+   "titleEn": null,
+   "titleKo": "디어",
+   "firstReleaseDate": "2024-05-20",
+   "releases": [
+    {
+     "trackId": 1745507749,
+     "album": "Dear",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/2e/04/2b2e040c-6c06-a3bf-3abd-5c3bdb2211d8/24UMGIM50859.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-05-20"
+    },
+    {
+     "trackId": 1823814198,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-05-20"
+    }
+   ]
+  },
+  {
+   "slug": "lilac",
+   "title": "ライラック",
+   "titleEn": "Lilac",
+   "titleKo": "라일락",
+   "firstReleaseDate": "2024-04-12",
+   "releases": [
+    {
+     "trackId": 1739088799,
+     "album": "ライラック",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/3b/b2/4c3bb247-3be8-0c57-aa9a-7f1775a7b7a8/24UMGIM32931.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-04-12"
+    },
+    {
+     "trackId": 1823814197,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-04-12"
+    }
+   ]
+  },
+  {
+   "slug": "nachtmusik",
+   "title": "ナハトムジーク",
+   "titleEn": "Nachtmusik",
+   "titleKo": "나흐트무지크",
+   "firstReleaseDate": "2024-01-17",
+   "releases": [
+    {
+     "trackId": 1724293062,
+     "album": "ナハトムジーク",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/8f/e1/5b8fe1a0-ea29-07f3-af25-a1a6892254ff/23UM1IM65481.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-01-17"
+    },
+    {
+     "trackId": 1823814196,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2024-01-17"
+    }
+   ]
+  },
+  {
+   "slug": "anatani",
+   "title": "あなたに",
+   "titleEn": "Anatani",
+   "titleKo": "당신에게",
+   "firstReleaseDate": "2023-10-25",
+   "releases": [
+    {
+     "trackId": 1710693262,
+     "album": "あなたに",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/17/88/3f/17883f33-3170-85cf-4fd9-ac9a44141984/23UM1IM18978.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-10-25"
+    }
+   ]
+  },
+  {
+   "slug": "antenna",
+   "title": "ANTENNA",
+   "titleEn": "Antenna",
+   "titleKo": "안테나",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691229799,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    },
+    {
+     "trackId": 1823814192,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "bff",
+   "title": "BFF",
+   "titleEn": null,
+   "titleKo": "비에프에프",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691230122,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "blizzard",
+   "title": "Blizzard",
+   "titleEn": null,
+   "titleKo": "블리자드",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691229811,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "doodle",
+   "title": "Doodle",
+   "titleEn": null,
+   "titleKo": "두들",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691230114,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "feeling",
+   "title": "Feeling",
+   "titleEn": null,
+   "titleKo": "필링",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691230123,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "loneliness",
+   "title": "Loneliness",
+   "titleEn": null,
+   "titleKo": "론리니스",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691229816,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "norn",
+   "title": "norn",
+   "titleEn": "Norn",
+   "titleKo": "노른",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691229817,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "unloveless",
+   "title": "アンラブレス",
+   "titleEn": "Unloveless",
+   "titleKo": "언러브리스",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691229815,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "daidai",
+   "title": "橙",
+   "titleEn": "Daidai",
+   "titleKo": "오렌지빛",
+   "firstReleaseDate": "2023-07-04",
+   "releases": [
+    {
+     "trackId": 1691229819,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-07-04"
+    }
+   ]
+  },
+  {
+   "slug": "magic",
+   "title": "Magic",
+   "titleEn": null,
+   "titleKo": "매직",
+   "firstReleaseDate": "2023-06-14",
+   "releases": [
+    {
+     "trackId": 1691229801,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-06-14"
+    },
+    {
+     "trackId": 1823814190,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-06-14"
+    }
+   ]
+  },
+  {
+   "slug": "que-sera-sera",
+   "title": "ケセラセラ",
+   "titleEn": "Que Sera Sera",
+   "titleKo": "케세라세라",
+   "firstReleaseDate": "2023-04-25",
+   "releases": [
+    {
+     "trackId": 1691229813,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-04-25"
+    },
+    {
+     "trackId": 1681600508,
+     "album": "ケセラセラ",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/22/db/2522db04-1404-086a-c8a2-253484030b36/23UMGIM37150.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-04-25"
+    },
+    {
+     "trackId": 1823814188,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-04-25"
+    }
+   ]
+  },
+  {
+   "slug": "floriginal",
+   "title": "フロリジナル",
+   "titleEn": "Floriginal",
+   "titleKo": "플로리지널",
+   "firstReleaseDate": "2022-11-08",
+   "releases": [
+    {
+     "trackId": 1648865586,
+     "album": "Soranji",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e1/ec/d4/e1ecd4b4-4f2f-c49e-fa95-958c6b4cf7ab/22UM1IM16537.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-11-08"
+    }
+   ]
+  },
+  {
+   "slug": "i-m-invincible",
+   "title": "私は最強",
+   "titleEn": "I’m invincible",
+   "titleKo": "나는 최강",
+   "firstReleaseDate": "2022-11-08",
+   "releases": [
+    {
+     "trackId": 1691229807,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-11-08"
+    },
+    {
+     "trackId": 1648865581,
+     "album": "Soranji",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e1/ec/d4/e1ecd4b4-4f2f-c49e-fa95-958c6b4cf7ab/22UM1IM16537.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-11-08"
+    },
+    {
+     "trackId": 1823814187,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-11-08"
+    }
+   ]
+  },
+  {
+   "slug": "soranji",
+   "title": "Soranji",
+   "titleEn": null,
+   "titleKo": "소란지",
+   "firstReleaseDate": "2022-10-18",
+   "releases": [
+    {
+     "trackId": 1691229814,
+     "album": "ANTENNA",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-10-18"
+    },
+    {
+     "trackId": 1648865575,
+     "album": "Soranji",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e1/ec/d4/e1ecd4b4-4f2f-c49e-fa95-958c6b4cf7ab/22UM1IM16537.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-10-18"
+    },
+    {
+     "trackId": 1823814186,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-10-18"
+    }
+   ]
+  },
+  {
+   "slug": "part-of-me",
+   "title": "Part of me",
+   "titleEn": null,
+   "titleKo": "파트 오브 미",
+   "firstReleaseDate": "2022-07-07",
+   "releases": [
+    {
+     "trackId": 1627629634,
+     "album": "Unity",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/11/66/45116621-c965-642d-43ef-b8cf33711bde/22UMGIM58754.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-07-07"
+    },
+    {
+     "trackId": 1675599197,
+     "album": "Unity (Expanded Edition)",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/66/f7e8661f-c89e-5df9-979e-45f7cf875b55/23UMGIM17971.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-07-07"
+    }
+   ]
+  },
+  {
+   "slug": "kimiwo-shiranai",
+   "title": "君を知らない",
+   "titleEn": "Kimiwo Shiranai",
+   "titleKo": "너를 몰라",
+   "firstReleaseDate": "2022-07-07",
+   "releases": [
+    {
+     "trackId": 1627629626,
+     "album": "Unity",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/11/66/45116621-c965-642d-43ef-b8cf33711bde/22UMGIM58754.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-07-07"
+    },
+    {
+     "trackId": 1675599094,
+     "album": "Unity (Expanded Edition)",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/66/f7e8661f-c89e-5df9-979e-45f7cf875b55/23UMGIM17971.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-07-07"
+    }
+   ]
+  },
+  {
+   "slug": "enen",
+   "title": "延々",
+   "titleEn": "Enen",
+   "titleKo": "끝없이",
+   "firstReleaseDate": "2022-07-07",
+   "releases": [
+    {
+     "trackId": 1627629633,
+     "album": "Unity",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/11/66/45116621-c965-642d-43ef-b8cf33711bde/22UMGIM58754.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-07-07"
+    },
+    {
+     "trackId": 1675599100,
+     "album": "Unity (Expanded Edition)",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/66/f7e8661f-c89e-5df9-979e-45f7cf875b55/23UMGIM17971.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-07-07"
+    }
+   ]
+  },
+  {
+   "slug": "blue-ambience",
+   "title": "ブルーアンビエンス",
+   "titleEn": "Blue Ambience",
+   "titleKo": "블루 앰비언스",
+   "firstReleaseDate": "2022-06-15",
+   "releases": [
+    {
+     "trackId": 1627629624,
+     "album": "Unity",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/11/66/45116621-c965-642d-43ef-b8cf33711bde/22UMGIM58754.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-06-15"
+    },
+    {
+     "trackId": 1675599090,
+     "album": "Unity (Expanded Edition)",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/66/f7e8661f-c89e-5df9-979e-45f7cf875b55/23UMGIM17971.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-06-15"
+    }
+   ]
+  },
+  {
+   "slug": "dance-hall",
+   "title": "ダンスホール",
+   "titleEn": "Dance Hall",
+   "titleKo": "댄스홀",
+   "firstReleaseDate": "2022-05-24",
+   "releases": [
+    {
+     "trackId": 1627629623,
+     "album": "Unity",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/11/66/45116621-c965-642d-43ef-b8cf33711bde/22UMGIM58754.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-05-24"
+    },
+    {
+     "trackId": 1675599085,
+     "album": "Unity (Expanded Edition)",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/66/f7e8661f-c89e-5df9-979e-45f7cf875b55/23UMGIM17971.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-05-24"
+    },
+    {
+     "trackId": 1623304209,
+     "album": "ダンスホール",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/20/05/b7200500-e97d-8c79-7cf2-99a6fb1aaf4d/22UMGIM50592.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-05-24"
+    },
+    {
+     "trackId": 1823814183,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-05-24"
+    }
+   ]
+  },
+  {
+   "slug": "new-my-normal",
+   "title": "ニュー・マイ・ノーマル",
+   "titleEn": "New My Normal",
+   "titleKo": "뉴 마이 노멀",
+   "firstReleaseDate": "2022-03-18",
+   "releases": [
+    {
+     "trackId": 1627629620,
+     "album": "Unity",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/11/66/45116621-c965-642d-43ef-b8cf33711bde/22UMGIM58754.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-03-18"
+    },
+    {
+     "trackId": 1675598984,
+     "album": "Unity (Expanded Edition)",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/66/f7e8661f-c89e-5df9-979e-45f7cf875b55/23UMGIM17971.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-03-18"
+    },
+    {
+     "trackId": 1614180831,
+     "album": "ニュー・マイ・ノーマル",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/da/89/c8/da89c8b3-c7ec-c3b0-ea2d-b251433eb9ee/22UMGIM18083.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-03-18"
+    },
+    {
+     "trackId": 1823814182,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2022-03-18"
+    }
+   ]
+  },
+  {
+   "slug": "theater",
+   "title": "Theater",
+   "titleEn": null,
+   "titleKo": "시어터",
+   "firstReleaseDate": "2020-07-07",
+   "releases": [
+    {
+     "trackId": 1509924372,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2020-07-07"
+    }
+   ]
+  },
+  {
+   "slug": "stardom",
+   "title": "スターダム",
+   "titleEn": null,
+   "titleKo": "스타덤",
+   "firstReleaseDate": "2020-06-24",
+   "releases": [
+    {
+     "trackId": 1509923628,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2020-06-24"
+    }
+   ]
+  },
+  {
+   "slug": "avoid-note",
+   "title": "アボイドノート",
+   "titleEn": null,
+   "titleKo": "어보이드 노트",
+   "firstReleaseDate": "2020-05-27",
+   "releases": [
+    {
+     "trackId": 1509924368,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2020-05-27"
+    }
+   ]
+  },
+  {
+   "slug": "present",
+   "title": "PRESENT",
+   "titleEn": null,
+   "titleKo": "프레젠트",
+   "firstReleaseDate": "2020-04-10",
+   "releases": [
+    {
+     "trackId": 1504783764,
+     "album": "PRESENT (English ver.)",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/b7/28/dab72831-ea8f-326d-6aff-b0547e5d73e9/20UMGIM23418.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2020-04-10"
+    },
+    {
+     "trackId": 1509924370,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2020-05-08"
+    }
+   ]
+  },
+  {
+   "slug": "circle",
+   "title": "Circle",
+   "titleEn": null,
+   "titleKo": "서클",
+   "firstReleaseDate": "2019-10-02",
+   "releases": [
+    {
+     "trackId": 1475233734,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1606370496,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "inspiration",
+   "title": "InsPirATioN",
+   "titleEn": "Inspiration",
+   "titleKo": "인스피레이션",
+   "firstReleaseDate": "2019-10-02",
+   "releases": [
+    {
+     "trackId": 1475232918,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1606368932,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "ke-mo-sah-bee",
+   "title": "Ke-Mo Sah-Bee",
+   "titleEn": null,
+   "titleKo": "케모사비",
+   "firstReleaseDate": "2019-10-02",
+   "releases": [
+    {
+     "trackId": 1475233721,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1606369685,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "propose",
+   "title": "ProPose",
+   "titleEn": "Propose",
+   "titleKo": "프러포즈",
+   "firstReleaseDate": "2019-10-02",
+   "releases": [
+    {
+     "trackId": 1475233533,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1606369381,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "soup",
+   "title": "Soup",
+   "titleEn": null,
+   "titleKo": "수프",
+   "firstReleaseDate": "2019-10-02",
+   "releases": [
+    {
+     "trackId": 1475233731,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1606370365,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "viking",
+   "title": "Viking",
+   "titleEn": null,
+   "titleKo": "바이킹",
+   "firstReleaseDate": "2019-10-02",
+   "releases": [
+    {
+     "trackId": 1475233532,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1606369361,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "kudari",
+   "title": "クダリ",
+   "titleEn": "Kudari",
+   "titleKo": "쿠다리",
+   "firstReleaseDate": "2019-10-02",
+   "releases": [
+    {
+     "trackId": 1475233552,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1606369668,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "usojya-naiyo",
+   "title": "嘘じゃないよ",
+   "titleEn": "Usojya Naiyo",
+   "titleKo": "거짓말 아니야",
+   "firstReleaseDate": "2019-10-02",
+   "releases": [
+    {
+     "trackId": 1475233724,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1606369967,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "attitude",
+   "title": "Attitude",
+   "titleEn": null,
+   "titleKo": "애티튜드",
+   "firstReleaseDate": "2019-10-01",
+   "releases": [
+    {
+     "trackId": 1475232925,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-01"
+    },
+    {
+     "trackId": 1606369030,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "cheers",
+   "title": "CHEERS",
+   "titleEn": "Cheers",
+   "titleKo": "치어스",
+   "firstReleaseDate": "2019-09-19",
+   "releases": [
+    {
+     "trackId": 1475233530,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-09-19"
+    },
+    {
+     "trackId": 1606369356,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1509924376,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/df/bb/57/dfbb5773-a196-daa0-32e1-800abb74d499/20UMGIM30335.crop.jpg/100x100bb.jpg",
+     "releaseDate": "2020-07-07"
+    }
+   ]
+  },
+  {
+   "slug": "lovin",
+   "title": "lovin'",
+   "titleEn": "Lovin'",
+   "titleKo": "러빈",
+   "firstReleaseDate": "2019-08-17",
+   "releases": [
+    {
+     "trackId": 1475233708,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-08-17"
+    },
+    {
+     "trackId": 1606369679,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "inferno",
+   "title": "インフェルノ",
+   "titleEn": "Inferno",
+   "titleKo": "인페르노",
+   "firstReleaseDate": "2019-07-18",
+   "releases": [
+    {
+     "trackId": 1475233528,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-07-18"
+    },
+    {
+     "trackId": 1606369038,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1471459432,
+     "album": "インフェルノ",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d6/9e/54/d69e54ca-2d82-f291-d745-9a706aa26940/19UMGIM59475.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-07-18"
+    },
+    {
+     "trackId": 1509924367,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    }
+   ]
+  },
+  {
+   "slug": "how-to",
+   "title": "How-to",
+   "titleEn": null,
+   "titleKo": "하우 투",
+   "firstReleaseDate": "2019-04-02",
+   "releases": [
+    {
+     "trackId": 1475233728,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-04-02"
+    },
+    {
+     "trackId": 1606369982,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1454643220,
+     "album": "ロマンチシズム",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/39/10/40/39104035-3ebf-1cec-9294-cce6ccff7086/19UMGIM12455.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-04-02"
+    }
+   ]
+  },
+  {
+   "slug": "tsuki-to-anemone",
+   "title": "月とアネモネ",
+   "titleEn": null,
+   "titleKo": "달과 아네모네",
+   "firstReleaseDate": "2019-04-02",
+   "releases": [
+    {
+     "trackId": 1454643223,
+     "album": "ロマンチシズム",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/39/10/40/39104035-3ebf-1cec-9294-cce6ccff7086/19UMGIM12455.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-04-02"
+    },
+    {
+     "trackId": 1454643225,
+     "album": "ロマンチシズム",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/39/10/40/39104035-3ebf-1cec-9294-cce6ccff7086/19UMGIM12455.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-04-02"
+    },
+    {
+     "trackId": 1454643226,
+     "album": "Romanticism",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/14/6d/d6/146dd60b-c5cd-f45e-e878-293f64d13b77/dj.uchehnse.jpg/100x100bb.jpg",
+     "releaseDate": "2019-04-02"
+    }
+   ]
+  },
+  {
+   "slug": "romanticism",
+   "title": "ロマンチシズム",
+   "titleEn": "Romanticism",
+   "titleKo": "로맨티시즘",
+   "firstReleaseDate": "2019-03-15",
+   "releases": [
+    {
+     "trackId": 1475233722,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-03-15"
+    },
+    {
+     "trackId": 1606369960,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1454643219,
+     "album": "ロマンチシズム",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/39/10/40/39104035-3ebf-1cec-9294-cce6ccff7086/19UMGIM12455.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-03-15"
+    },
+    {
+     "trackId": 1509924212,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-03-15"
+    }
+   ]
+  },
+  {
+   "slug": "folktale",
+   "title": "Folktale",
+   "titleEn": null,
+   "titleKo": "포크테일",
+   "firstReleaseDate": "2019-01-08",
+   "releases": [
+    {
+     "trackId": 1475233827,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-01-08"
+    },
+    {
+     "trackId": 1606370502,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1445145973,
+     "album": "僕のこと",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/30/a9/3730a9f0-50d3-e4e1-9f4d-620b30380414/18UMGIM80785.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-01-08"
+    }
+   ]
+  },
+  {
+   "slug": "tomoshibi",
+   "title": "灯火",
+   "titleEn": null,
+   "titleKo": "등불",
+   "firstReleaseDate": "2019-01-08",
+   "releases": [
+    {
+     "trackId": 1445145971,
+     "album": "僕のこと",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/30/a9/3730a9f0-50d3-e4e1-9f4d-620b30380414/18UMGIM80785.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-01-08"
+    }
+   ]
+  },
+  {
+   "slug": "bokuno-koto",
+   "title": "僕のこと",
+   "titleEn": "Bokuno Koto",
+   "titleKo": "나의 것",
+   "firstReleaseDate": "2018-12-26",
+   "releases": [
+    {
+     "trackId": 1475233541,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-12-26"
+    },
+    {
+     "trackId": 1606369515,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1445145789,
+     "album": "僕のこと",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/30/a9/3730a9f0-50d3-e4e1-9f4d-620b30380414/18UMGIM80785.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-12-26"
+    },
+    {
+     "trackId": 1660746358,
+     "album": "僕のこと (Orchestra ver.)",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0d/bf/86/0dbf86b1-a6c0-bff9-ad52-98d371bbffaf/22UM1IM42360.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2023-01-09"
+    },
+    {
+     "trackId": 1509924202,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-12-26"
+    }
+   ]
+  },
+  {
+   "slug": "a-priori",
+   "title": "ア・プリオリ",
+   "titleEn": null,
+   "titleKo": "아 프리오리",
+   "firstReleaseDate": "2018-08-01",
+   "releases": [
+    {
+     "trackId": 1408505420,
+     "album": "青と夏",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-08-01"
+    }
+   ]
+  },
+  {
+   "slug": "tenbyouno-uta",
+   "title": "点描の唄",
+   "titleEn": "Tenbyouno Uta",
+   "titleKo": "점묘의 노래",
+   "firstReleaseDate": "2018-08-01",
+   "releases": [
+    {
+     "trackId": 1606370505,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1408505419,
+     "album": "青と夏",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-08-01"
+    }
+   ]
+  },
+  {
+   "slug": "ao-to-natsu",
+   "title": "青と夏",
+   "titleEn": "Ao To Natsu",
+   "titleKo": "푸름과 여름",
+   "firstReleaseDate": "2018-07-12",
+   "releases": [
+    {
+     "trackId": 1475233547,
+     "album": "Attitude",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/ce/f5/e5cef5f0-a5c3-2f52-6c42-b3c2b32db70f/19UMGIM67614.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-07-12"
+    },
+    {
+     "trackId": 1606369524,
+     "album": "Attitude (Expanded Edition)",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2019-10-02"
+    },
+    {
+     "trackId": 1408505264,
+     "album": "青と夏",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-07-12"
+    },
+    {
+     "trackId": 1509924199,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-07-12"
+    }
+   ]
+  },
+  {
+   "slug": "coffee",
+   "title": "Coffee",
+   "titleEn": null,
+   "titleKo": "커피",
+   "firstReleaseDate": "2018-04-17",
+   "releases": [
+    {
+     "trackId": 1360524272,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    }
+   ]
+  },
+  {
+   "slug": "party",
+   "title": "PARTY",
+   "titleEn": "Party",
+   "titleKo": "파티",
+   "firstReleaseDate": "2018-04-17",
+   "releases": [
+    {
+     "trackId": 1360524254,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    }
+   ]
+  },
+  {
+   "slug": "reverse",
+   "title": "REVERSE",
+   "titleEn": "Reverse",
+   "titleKo": "리버스",
+   "firstReleaseDate": "2018-04-17",
+   "releases": [
+    {
+     "trackId": 1360524271,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    }
+   ]
+  },
+  {
+   "slug": "splash",
+   "title": "SPLASH!!!",
+   "titleEn": "Splash",
+   "titleKo": "스플래시",
+   "firstReleaseDate": "2018-04-17",
+   "releases": [
+    {
+     "trackId": 1360524270,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    }
+   ]
+  },
+  {
+   "slug": "they-are",
+   "title": "They are",
+   "titleEn": "They Are",
+   "titleKo": "데이 아",
+   "firstReleaseDate": "2018-04-17",
+   "releases": [
+    {
+     "trackId": 1360524265,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    }
+   ]
+  },
+  {
+   "slug": "aufheben",
+   "title": "アウフヘーベン",
+   "titleEn": "Aufheben",
+   "titleKo": "아우프헤벤",
+   "firstReleaseDate": "2018-04-17",
+   "releases": [
+    {
+     "trackId": 1360524276,
+     "album": "Ensemble",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/5d/90/4a/5d904a5e-6c68-1d2f-6de2-1eecd33c223b/00602567503408_00014.crop.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    },
+    {
+     "trackId": 1360524260,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-18"
+    },
+    {
+     "trackId": 1509923764,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-18"
+    }
+   ]
+  },
+  {
+   "slug": "hajimari",
+   "title": "はじまり",
+   "titleEn": "Hajimari",
+   "titleKo": "시작",
+   "firstReleaseDate": "2018-04-17",
+   "releases": [
+    {
+     "trackId": 1360524262,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    }
+   ]
+  },
+  {
+   "slug": "log",
+   "title": "Log",
+   "titleEn": null,
+   "titleKo": "로그",
+   "firstReleaseDate": "2018-02-14",
+   "releases": [
+    {
+     "trackId": 1441018142,
+     "album": "Love me, Love you",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/c7/d7/c3c7d7b8-64b8-036a-b47f-21b24d280210/00602567350484.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-02-14"
+    }
+   ]
+  },
+  {
+   "slug": "love-me-love-you",
+   "title": "Love me, Love you",
+   "titleEn": "Love Me, Love You",
+   "titleKo": "러브 미 러브 유",
+   "firstReleaseDate": "2018-02-14",
+   "releases": [
+    {
+     "trackId": 1360524138,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    },
+    {
+     "trackId": 1441018140,
+     "album": "Love me, Love you",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/c7/d7/c3c7d7b8-64b8-036a-b47f-21b24d280210/00602567350484.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-02-14"
+    },
+    {
+     "trackId": 1509923762,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-02-14"
+    }
+   ]
+  },
+  {
+   "slug": "shunshu",
+   "title": "春愁",
+   "titleEn": "Shunshu",
+   "titleKo": "춘수",
+   "firstReleaseDate": "2018-02-14",
+   "releases": [
+    {
+     "trackId": 1441018143,
+     "album": "Love me, Love you",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/c7/d7/c3c7d7b8-64b8-036a-b47f-21b24d280210/00602567350484.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-02-14"
+    }
+   ]
+  },
+  {
+   "slug": "whoo-whoo-whoo",
+   "title": "WHOO WHOO WHOO",
+   "titleEn": "Whoo Whoo Whoo",
+   "titleKo": "우 우 우",
+   "firstReleaseDate": "2017-12-04",
+   "releases": [
+    {
+     "trackId": 1360524267,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-12-04"
+    },
+    {
+     "trackId": 1445041716,
+     "album": "WHOO WHOO WHOO",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/94/db/20/94db2052-2fc0-04c4-624e-e6bb142ef246/00602567234609.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-12-04"
+    }
+   ]
+  },
+  {
+   "slug": "on-my-mind",
+   "title": "On My MiND",
+   "titleEn": "On My Mind",
+   "titleKo": "온 마이 마인드",
+   "firstReleaseDate": "2017-08-29",
+   "releases": [
+    {
+     "trackId": 1360524273,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    },
+    {
+     "trackId": 1440885554,
+     "album": "WanteD! WanteD!",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/17/50/1d/17501d9c-dd50-1bf3-f33c-97761acbf473/00602557808063.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-08-29"
+    }
+   ]
+  },
+  {
+   "slug": "wanted-wanted",
+   "title": "WanteD! WanteD!",
+   "titleEn": null,
+   "titleKo": "원티드 원티드",
+   "firstReleaseDate": "2017-08-29",
+   "releases": [
+    {
+     "trackId": 1360524257,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-08-29"
+    },
+    {
+     "trackId": 1440885553,
+     "album": "WanteD! WanteD!",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/17/50/1d/17501d9c-dd50-1bf3-f33c-97761acbf473/00602557808063.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-08-29"
+    },
+    {
+     "trackId": 1509923758,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-08-30"
+    }
+   ]
+  },
+  {
+   "slug": "hikarinouta",
+   "title": "光のうた",
+   "titleEn": "Hikarinouta",
+   "titleKo": "빛의 노래",
+   "firstReleaseDate": "2017-08-29",
+   "releases": [
+    {
+     "trackId": 1440885555,
+     "album": "WanteD! WanteD!",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/17/50/1d/17501d9c-dd50-1bf3-f33c-97761acbf473/00602557808063.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-08-29"
+    }
+   ]
+  },
+  {
+   "slug": "switch",
+   "title": "SwitCh",
+   "titleEn": "Switch",
+   "titleKo": "스위치",
+   "firstReleaseDate": "2017-05-03",
+   "releases": [
+    {
+     "trackId": 1444321991,
+     "album": "どこかで日は昇る",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/97/0f/d1/970fd1c2-8a1e-9df5-3e61-5eed2177c3e7/00602557529258.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-05-03"
+    }
+   ]
+  },
+  {
+   "slug": "smile-of-dreamer",
+   "title": "スマイロブドリーマ",
+   "titleEn": "Smile of Dreamer",
+   "titleKo": "스마일 오브 드리머",
+   "firstReleaseDate": "2017-05-03",
+   "releases": [
+    {
+     "trackId": 1360524269,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2018-04-17"
+    },
+    {
+     "trackId": 1444321745,
+     "album": "どこかで日は昇る",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/97/0f/d1/970fd1c2-8a1e-9df5-3e61-5eed2177c3e7/00602557529258.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-05-03"
+    }
+   ]
+  },
+  {
+   "slug": "dokokade-hi-wa-noboru",
+   "title": "どこかで日は昇る",
+   "titleEn": "Dokokade Hi Wa Noboru",
+   "titleKo": "어딘가에서 해는 뜬다",
+   "firstReleaseDate": "2017-05-03",
+   "releases": [
+    {
+     "trackId": 1360524275,
+     "album": "ENSEMBLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-05-03"
+    },
+    {
+     "trackId": 1444321743,
+     "album": "どこかで日は昇る",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/97/0f/d1/970fd1c2-8a1e-9df5-3e61-5eed2177c3e7/00602557529258.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-05-03"
+    },
+    {
+     "trackId": 1509923757,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-05-03"
+    }
+   ]
+  },
+  {
+   "slug": "factory",
+   "title": "FACTORY",
+   "titleEn": "Factory",
+   "titleKo": "팩토리",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883693,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "journey",
+   "title": "JOURNEY",
+   "titleEn": "Journey",
+   "titleKo": "저니",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883706,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "just-a-friend",
+   "title": "Just a Friend",
+   "titleEn": null,
+   "titleKo": "저스트 어 프렌드",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883449,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "lion",
+   "title": "Lion",
+   "titleEn": null,
+   "titleKo": "라이온",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883166,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "softdrink",
+   "title": "soFt-dRink",
+   "titleEn": "Softdrink",
+   "titleKo": "소프트 드링크",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883424,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "ubu",
+   "title": "うブ",
+   "titleEn": "Ubu",
+   "titleKo": "우부",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883432,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    },
+    {
+     "trackId": 1440907981,
+     "album": "はじめてのMrs. GREEN APPLE",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/f7/cb/ddf7cba6-fde9-7915-c616-7a06883d5a7b/00602557810547.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "omochanoheitai",
+   "title": "おもちゃの兵隊",
+   "titleEn": "Omochanoheitai",
+   "titleKo": "장난감 병정",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883178,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "zesseiseibutsu",
+   "title": "絶世生物",
+   "titleEn": "Zesseiseibutsu",
+   "titleKo": "절세생물",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883180,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "kujiranouta",
+   "title": "鯨の唄",
+   "titleEn": "Kujiranouta",
+   "titleKo": "고래의 노래",
+   "firstReleaseDate": "2017-01-11",
+   "releases": [
+    {
+     "trackId": 1440883428,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    },
+    {
+     "trackId": 1440907975,
+     "album": "はじめてのMrs. GREEN APPLE",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/f7/cb/ddf7cba6-fde9-7915-c616-7a06883d5a7b/00602557810547.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    },
+    {
+     "trackId": 1509923754,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    }
+   ]
+  },
+  {
+   "slug": "in-the-morning",
+   "title": "In the Morning",
+   "titleEn": null,
+   "titleKo": "인 더 모닝",
+   "firstReleaseDate": "2016-11-02",
+   "releases": [
+    {
+     "trackId": 1440883174,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-11-02"
+    },
+    {
+     "trackId": 1444867227,
+     "album": "In the Morning",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2d/50/9c/2d509c13-8b32-eff0-1d67-a72979fdab7d/00600406810595.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-11-02"
+    },
+    {
+     "trackId": 1509923752,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-11-02"
+    }
+   ]
+  },
+  {
+   "slug": "oz",
+   "title": "Oz",
+   "titleEn": null,
+   "titleKo": "오즈",
+   "firstReleaseDate": "2016-11-02",
+   "releases": [
+    {
+     "trackId": 1440883439,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    },
+    {
+     "trackId": 1444867239,
+     "album": "In the Morning",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2d/50/9c/2d509c13-8b32-eff0-1d67-a72979fdab7d/00600406810595.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-11-02"
+    }
+   ]
+  },
+  {
+   "slug": "tsukimashitewa",
+   "title": "ツキマシテハ",
+   "titleEn": "Tsukimashitewa",
+   "titleKo": "츠키마시테와",
+   "firstReleaseDate": "2016-11-02",
+   "releases": [
+    {
+     "trackId": 1444867235,
+     "album": "In the Morning",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2d/50/9c/2d509c13-8b32-eff0-1d67-a72979fdab7d/00600406810595.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-11-02"
+    }
+   ]
+  },
+  {
+   "slug": "umbrella",
+   "title": "umbrella",
+   "titleEn": "Umbrella",
+   "titleKo": "엄브렐라",
+   "firstReleaseDate": "2016-06-15",
+   "releases": [
+    {
+     "trackId": 1440883699,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2017-01-11"
+    },
+    {
+     "trackId": 1445294673,
+     "album": "サママ・フェスティバル!",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/d4/a5/afd4a58e-aeeb-8f57-65bc-53f748426a37/00600406708588.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-06-15"
+    }
+   ]
+  },
+  {
+   "slug": "samama-festival",
+   "title": "サママ・フェスティバル!",
+   "titleEn": "Samama Festival!",
+   "titleKo": "사마마 페스티벌",
+   "firstReleaseDate": "2016-06-15",
+   "releases": [
+    {
+     "trackId": 1440883435,
+     "album": "Mrs. GREEN APPLE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/02/6d/e2026db1-a828-6437-2db1-536e454fe044/00602557312133.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-06-15"
+    },
+    {
+     "trackId": 1445294671,
+     "album": "サママ・フェスティバル!",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/d4/a5/afd4a58e-aeeb-8f57-65bc-53f748426a37/00600406708588.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-06-15"
+    },
+    {
+     "trackId": 1440907983,
+     "album": "はじめてのMrs. GREEN APPLE",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/f7/cb/ddf7cba6-fde9-7915-c616-7a06883d5a7b/00602557810547.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-06-15"
+    },
+    {
+     "trackId": 1509923751,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-06-15"
+    }
+   ]
+  },
+  {
+   "slug": "nonisakuuta",
+   "title": "ノニサクウタ",
+   "titleEn": "Nonisakuuta",
+   "titleKo": "들에 피는 노래",
+   "firstReleaseDate": "2016-06-15",
+   "releases": [
+    {
+     "trackId": 1445294675,
+     "album": "サママ・フェスティバル!",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/d4/a5/afd4a58e-aeeb-8f57-65bc-53f748426a37/00600406708588.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-06-15"
+    }
+   ]
+  },
+  {
+   "slug": "hello",
+   "title": "HeLLo",
+   "titleEn": "Hello",
+   "titleKo": "헬로",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788506,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "hug",
+   "title": "Hug",
+   "titleEn": null,
+   "titleKo": "허그",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788464,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "interlude-shiroi-asa",
+   "title": "InTerLuDe",
+   "titleEn": "Interlude - Shiroi Asa",
+   "titleKo": "인터루드",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788454,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "no-7",
+   "title": "No.7",
+   "titleEn": null,
+   "titleKo": "넘버 세븐",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788297,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "simple",
+   "title": "SimPle",
+   "titleEn": "Simple",
+   "titleKo": "심플",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788444,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "kikoridokei",
+   "title": "キコリ時計",
+   "titleEn": "Kikoridokei",
+   "titleKo": "나무꾼 시계",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788129,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "public",
+   "title": "パブリック",
+   "titleEn": "Public",
+   "titleKo": "퍼블릭",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788114,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    },
+    {
+     "trackId": 1509923749,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "misukasazu",
+   "title": "ミスカサズ",
+   "titleEn": "Misukasazu",
+   "titleKo": "미스카사즈",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788311,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "shokinouta",
+   "title": "庶幾の唄",
+   "titleEn": "Shokinouta",
+   "titleKo": "서기의 노래",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788515,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    },
+    {
+     "trackId": 1440907985,
+     "album": "はじめてのMrs. GREEN APPLE",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/f7/cb/ddf7cba6-fde9-7915-c616-7a06883d5a7b/00602557810547.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "aijou-to-hokosaki",
+   "title": "愛情と矛先",
+   "titleEn": "Aijou To Hokosaki",
+   "titleKo": "애정과 창끝",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440787907,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "watashi",
+   "title": "私",
+   "titleEn": "Watashi",
+   "titleKo": "나",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788138,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "ao",
+   "title": "藍",
+   "titleEn": "Ao",
+   "titleKo": "쪽빛",
+   "firstReleaseDate": "2016-01-13",
+   "releases": [
+    {
+     "trackId": 1440788121,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2016-01-13"
+    }
+   ]
+  },
+  {
+   "slug": "ehon",
+   "title": "えほん",
+   "titleEn": "Ehon",
+   "titleKo": "그림책",
+   "firstReleaseDate": "2015-12-16",
+   "releases": [
+    {
+     "trackId": 1445311691,
+     "album": "Speaking",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c7/a6/48/c7a6488d-2c80-e0ab-61f9-00f4342673b2/00600406642196.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-12-16"
+    }
+   ]
+  },
+  {
+   "slug": "koito-uta",
+   "title": "恋と吟",
+   "titleEn": "Koito Uta",
+   "titleKo": "사랑과 노래",
+   "firstReleaseDate": "2015-12-16",
+   "releases": [
+    {
+     "trackId": 1445311508,
+     "album": "Speaking",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c7/a6/48/c7a6488d-2c80-e0ab-61f9-00f4342673b2/00600406642196.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-12-16"
+    }
+   ]
+  },
+  {
+   "slug": "speaking",
+   "title": "Speaking",
+   "titleEn": null,
+   "titleKo": "스피킹",
+   "firstReleaseDate": "2015-11-12",
+   "releases": [
+    {
+     "trackId": 1440787926,
+     "album": "TWELVE",
+     "albumType": "original",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/3c/2f/623c2f78-5918-9c7c-74c5-1d695db1620c/00600406662392.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-11-12"
+    },
+    {
+     "trackId": 1444271004,
+     "album": "Speaking",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b6/84/95/b68495ba-a400-acd3-6190-468febd80549/00600406642219.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-11-12"
+    },
+    {
+     "trackId": 1445311504,
+     "album": "Speaking",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c7/a6/48/c7a6488d-2c80-e0ab-61f9-00f4342673b2/00600406642196.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-11-12"
+    },
+    {
+     "trackId": 1440907979,
+     "album": "はじめてのMrs. GREEN APPLE",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/f7/cb/ddf7cba6-fde9-7915-c616-7a06883d5a7b/00602557810547.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-11-12"
+    },
+    {
+     "trackId": 1509923748,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-12-16"
+    }
+   ]
+  },
+  {
+   "slug": "l-p",
+   "title": "L.P",
+   "titleEn": null,
+   "titleKo": "엘피",
+   "firstReleaseDate": "2015-07-01",
+   "releases": [
+    {
+     "trackId": 1440745449,
+     "album": "Variety",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0b/35/3a/0b353aeb-db33-a263-889d-1a8a7bfdbcec/00600406599247.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-07-01"
+    }
+   ]
+  },
+  {
+   "slug": "start",
+   "title": "StaRt",
+   "titleEn": "Start",
+   "titleKo": "스타트",
+   "firstReleaseDate": "2015-07-01",
+   "releases": [
+    {
+     "trackId": 1440745441,
+     "album": "Variety",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0b/35/3a/0b353aeb-db33-a263-889d-1a8a7bfdbcec/00600406599247.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-07-01"
+    },
+    {
+     "trackId": 1440907971,
+     "album": "はじめてのMrs. GREEN APPLE",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/f7/cb/ddf7cba6-fde9-7915-c616-7a06883d5a7b/00602557810547.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-07-01"
+    },
+    {
+     "trackId": 1509923743,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-07-08"
+    }
+   ]
+  },
+  {
+   "slug": "vip",
+   "title": "VIP",
+   "titleEn": null,
+   "titleKo": "브이아이피",
+   "firstReleaseDate": "2015-07-01",
+   "releases": [
+    {
+     "trackId": 1440745514,
+     "album": "Variety",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0b/35/3a/0b353aeb-db33-a263-889d-1a8a7bfdbcec/00600406599247.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-07-01"
+    }
+   ]
+  },
+  {
+   "slug": "zenmai",
+   "title": "ゼンマイ",
+   "titleEn": "Zenmai",
+   "titleKo": "젠마이",
+   "firstReleaseDate": "2015-07-01",
+   "releases": [
+    {
+     "trackId": 1440745517,
+     "album": "Variety",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0b/35/3a/0b353aeb-db33-a263-889d-1a8a7bfdbcec/00600406599247.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-07-01"
+    }
+   ]
+  },
+  {
+   "slug": "risky-game",
+   "title": "リスキーゲーム",
+   "titleEn": "Risky Game",
+   "titleKo": "리스키 게임",
+   "firstReleaseDate": "2015-07-01",
+   "releases": [
+    {
+     "trackId": 1440745446,
+     "album": "Variety",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0b/35/3a/0b353aeb-db33-a263-889d-1a8a7bfdbcec/00600406599247.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-07-01"
+    }
+   ]
+  },
+  {
+   "slug": "doutoku-to-sara",
+   "title": "道徳と皿",
+   "titleEn": "Doutoku To Sara",
+   "titleKo": "도덕과 접시",
+   "firstReleaseDate": "2015-07-01",
+   "releases": [
+    {
+     "trackId": 1440745521,
+     "album": "Variety",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0b/35/3a/0b353aeb-db33-a263-889d-1a8a7bfdbcec/00600406599247.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-07-01"
+    },
+    {
+     "trackId": 1823814367,
+     "album": "10",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cc/26/a0cc2636-c5ce-3058-fe52-7b65b90e8ec1/25UMGIM77456.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2025-07-07"
+    }
+   ]
+  },
+  {
+   "slug": "conflict",
+   "title": "CONFLICT",
+   "titleEn": "Conflict",
+   "titleKo": "컨플릭트",
+   "firstReleaseDate": "2015-02-18",
+   "releases": [
+    {
+     "trackId": 1440794976,
+     "album": "Progressive",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c0/80/67/c08067ed-2ba4-d609-add3-7b599f47d83a/00600406565457.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-02-18"
+    }
+   ]
+  },
+  {
+   "slug": "wall-flower",
+   "title": "WaLL FloWeR",
+   "titleEn": "Wall Flower",
+   "titleKo": "월 플라워",
+   "firstReleaseDate": "2015-02-18",
+   "releases": [
+    {
+     "trackId": 1440795112,
+     "album": "Progressive",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c0/80/67/c08067ed-2ba4-d609-add3-7b599f47d83a/00600406565457.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-02-18"
+    }
+   ]
+  },
+  {
+   "slug": "anzenpai",
+   "title": "アンゼンパイ",
+   "titleEn": "Anzenpai",
+   "titleKo": "안젠파이",
+   "firstReleaseDate": "2015-02-18",
+   "releases": [
+    {
+     "trackId": 1440794980,
+     "album": "Progressive",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c0/80/67/c08067ed-2ba4-d609-add3-7b599f47d83a/00600406565457.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-02-18"
+    }
+   ]
+  },
+  {
+   "slug": "naniwo-naniwo",
+   "title": "ナニヲナニヲ",
+   "titleEn": "Naniwo Naniwo",
+   "titleKo": "나니오 나니오",
+   "firstReleaseDate": "2015-02-18",
+   "releases": [
+    {
+     "trackId": 1440794967,
+     "album": "Progressive",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c0/80/67/c08067ed-2ba4-d609-add3-7b599f47d83a/00600406565457.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-02-18"
+    },
+    {
+     "trackId": 1441018146,
+     "album": "Love Me, Love You",
+     "albumType": "single",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/0d/cf/3d/0dcf3dd1-4ae9-1676-15cd-d1437e92d02d/00602567350484_00005.crop.jpg/100x100bb.jpg",
+     "releaseDate": "2018-02-14"
+    }
+   ]
+  },
+  {
+   "slug": "gahoujin",
+   "title": "我逢人",
+   "titleEn": "Gahoujin",
+   "titleKo": "가호진",
+   "firstReleaseDate": "2015-02-18",
+   "releases": [
+    {
+     "trackId": 1440794901,
+     "album": "Progressive",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c0/80/67/c08067ed-2ba4-d609-add3-7b599f47d83a/00600406565457.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-02-18"
+    },
+    {
+     "trackId": 1440907973,
+     "album": "はじめてのMrs. GREEN APPLE",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/f7/cb/ddf7cba6-fde9-7915-c616-7a06883d5a7b/00602557810547.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-02-18"
+    },
+    {
+     "trackId": 1509923740,
+     "album": "5",
+     "albumType": "best",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/5c/85/dd5c85d8-d3a1-0d7a-0cbb-74944f90f87a/20UMGIM31113.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-02-18"
+    }
+   ]
+  },
+  {
+   "slug": "hibi-to-kimi",
+   "title": "日々と君",
+   "titleEn": "Hibi To Kimi",
+   "titleKo": "나날과 너",
+   "firstReleaseDate": "2015-02-18",
+   "releases": [
+    {
+     "trackId": 1440795104,
+     "album": "Progressive",
+     "albumType": "mini",
+     "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c0/80/67/c08067ed-2ba4-d609-add3-7b599f47d83a/00600406565457.rgb.jpg/100x100bb.jpg",
+     "releaseDate": "2015-02-18"
+    }
+   ]
+  }
+ ],
+ "artist": "Mrs. GREEN APPLE",
+ "artistId": 962221033,
+ "syncedAt": "2026-12-09"
+}
