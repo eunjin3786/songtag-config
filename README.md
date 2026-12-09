@@ -5,7 +5,7 @@ SongTag 앱의 **원격 설정** 저장소. 앱은 실행 시 두 파일을 읽�
 - `version.json`(iOS) · `version-android.json`(Android): 서비스 종료 / 강제 업데이트 / 업데이트 권고 / 공지. 스키마는 같고, Android 는 `storeURL` 에 Play 스토어 링크, 버전은 `versionName` 과 비교
 - `korean-aliases.json`: 한글 검색 사전 (한글 별칭 → iTunes 원제). 앱 업데이트 없이 한글 검색어를 늘린다
 - `catalog.json`: Mrs. GREEN APPLE 곡 목록(jams-map DB 사본) + 아티스트 한글 별칭
-  - `songs`는 GitHub Actions(`sync-catalog`)가 매일 UTC 19:00에 jams-map DB에서 받아 덮어쓴다. 직접 고치지 않는다
+  - `songs`는 GitHub Actions(`sync-catalog`)가 매주 월요일 UTC 19:00에 jams-map DB에서 받아 덮어쓴다. 직접 고치지 않는다
   - `artists`(아티스트 한글 별칭)는 jams-map에 없어 이 파일에서 직접 고친다. 동기화는 건드리지 않는다
   - 앱이 jams-map 서버 대신 이 사본을 읽어, jams-map이 다운되거나 전송량이 늘어도 서로 영향을 주지 않는다
   - 수동 갱신: Actions 탭 → sync catalog → Run workflow. 비밀값 `SUPABASE_URL`·`SUPABASE_ANON_KEY` 필요

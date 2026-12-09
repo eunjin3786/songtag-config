@@ -1,9 +1,10 @@
 name: sync catalog
 
-# jams-map DB 는 매일 UTC 18:00(JST 03:00)에 iTunes 와 동기화된다. 그 뒤에 사본을 갱신한다
+# 곡이 바뀌는 건 신곡·한글 제목 수정 때뿐이라 주 1회면 된다. 그 사이 신곡은 앱이 iTunes 로 보충한다.
+# jams-map DB 는 매일 UTC 18:00(JST 03:00)에 iTunes 와 동기화되니, 그 1시간 뒤(월요일)에 돈다
 on:
   schedule:
-    - cron: "0 19 * * *"
+    - cron: "0 19 * * 1"
   workflow_dispatch:
 
 permissions:
